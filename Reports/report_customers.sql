@@ -1,6 +1,9 @@
+*/
 ------------------------------------------------------------------------------------------
 1. A thorough report regarding customers' behavior and how much impact they have on the business
 ----------------------------------------------------------------------------------------- 
+*/
+
 create view gold.report_customers as 
 with base_query as (
 select 
