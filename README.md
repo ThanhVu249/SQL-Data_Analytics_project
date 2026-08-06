@@ -1,1 +1,2 @@
 # SQL-Data_Analytics_project
+This project is the 2nd part of the Data Warehouse project before where I used different methods such as CTE, subqueries, window functions to generate a comprehensive report about customers spending behaviour, loyalty, product winners, lifespan, e.t.c... to help decision-makers understand how different products is performing, how much impacts each customer has on busineness. Through these insights, we aim to develop strategic approach for each products in order to ensure stable cashflow within the business operations. 
